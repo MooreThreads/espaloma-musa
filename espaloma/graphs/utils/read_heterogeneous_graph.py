@@ -94,7 +94,7 @@ def from_homogeneous_and_mol(g, offmol):
     hg = {}
 
     # get adjacency matrix
-    a = g.adjacency_matrix()
+    a = g.adj_external() if hasattr(g, "adj_external") else g.adjacency_matrix()
 
     # get all the indices
     idxs = relationship_indices_from_offmol(offmol)

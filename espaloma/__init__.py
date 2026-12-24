@@ -4,6 +4,8 @@ Extensible Surrogate Potential of Ab initio Learned and Optimized by Message-pas
 """
 
 from . import metrics, units, data, app, graphs, mm, nn
+from .graphs.musa_backend import install_dgl_musa_backend
+install_dgl_musa_backend()
 from .app.experiment import *
 from .graphs.graph import Graph
 from .metrics import GraphMetric
